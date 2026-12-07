@@ -82,7 +82,7 @@
       },
       {
         id: "EVT-502", actor: "dev-backend@acme.in", channel: "Cursor / Copilot Chat", kind: "SECRET",
-        raw: "Why is this webhook signature check failing?\nSTRIPE_SECRET = 'sk_live_51Nx92AbCdEfGhIjKlMnOpQr'\nstripe.Webhook.construct_event(payload, sig, whsec_99182ab)",
+        raw: "Why is this webhook signature check failing?\nSTRIPE_SECRET = 'sk_live_••••(sample_token_masked)'\nstripe.Webhook.construct_event(payload, sig, 'whsec_••••(sample_secret)')",
         entities: ["Stripe Live Key", "Webhook Secret"],
         redacted: "[BLOCKED — Live production credential detected. Rotate key or strip before sending.]",
         why: "Live payment keys cannot simply be masked silently without alerting security; hard-block stops accidental secret exfiltration immediately."
